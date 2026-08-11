@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A student academic grades dashboard.">
+    <meta
+        name="description"
+        content="A student academic performance tracking dashboard."
+    >
 
     <title>Grades Dashboard</title>
 
@@ -12,10 +15,96 @@
 
 <body>
 
-    <main>
-        <h1>Grades Dashboard</h1>
-        <p>Academic performance tracking system.</p>
+    <header class="site-header">
+        <div class="container">
+            <h1>Grades Dashboard</h1>
+            <p>Academic Performance Tracker</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="summary-section" aria-labelledby="summary-heading">
+            <h2 id="summary-heading">Academic Overview</h2>
+
+            <div class="summary-grid">
+
+                <article class="summary-card">
+                    <h3>Average</h3>
+                    <p class="summary-value">--</p>
+                </article>
+
+                <article class="summary-card">
+                    <h3>GPA</h3>
+                    <p class="summary-value">--</p>
+                </article>
+
+                <article class="summary-card">
+                    <h3>Total Units</h3>
+                    <p class="summary-value">--</p>
+                </article>
+
+                <article class="summary-card">
+                    <h3>Completed</h3>
+                    <p class="summary-value">--</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="performance-section" aria-labelledby="performance-heading">
+            <div class="section-heading">
+                <div>
+                    <h2 id="performance-heading">Academic Performance</h2>
+                    <p>Review your academic progress and results.</p>
+                </div>
+
+                <label for="semester-filter">
+                    Semester
+                    <select id="semester-filter">
+                        <option value="all">All Semesters</option>
+                    </select>
+                </label>
+            </div>
+        </section>
+
+        <section class="units-section" aria-labelledby="units-heading">
+            <div class="section-heading">
+                <div>
+                    <h2 id="units-heading">Academic Units</h2>
+                    <p>Your registered academic units and results.</p>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Code</th>
+                            <th scope="col">Unit</th>
+                            <th scope="col">Semester</th>
+                            <th scope="col">Marks</th>
+                            <th scope="col">Grade</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td colspan="6">No academic records available.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
     </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>Grades Dashboard</p>
+        </div>
+    </footer>
 
     <script src="js/app.js"></script>
 </body>
